@@ -1,0 +1,154 @@
+[
+    {
+        "question": "What is Artificial Intelligence?",
+        "answer": "Artificial Intelligence is the simulation of human intelligence by machines."
+    },
+    {
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a branch of AI where computers learn from data."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a popular programming language used for web development, AI, data science and automation."
+    },
+    {
+        "question": "Who developed Python?",
+        "answer": "Python was developed by Guido van Rossum."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "NLP stands for Natural Language Processing."
+    },
+    {
+        "question": "What is a chatbot?",
+        "answer": "A chatbot is a software application that can communicate with users using text or voice."
+    },
+    {
+        "question": "What is CodeAlpha?",
+        "answer": "CodeAlpha is a company that provides internship opportunities in various technologies."
+    },
+    {
+        "question": "How do I exit the chatbot?",
+        "answer": "Type 'exit' and press Enter."
+    },
+{
+    "question": "What is a database?",
+    "answer": "A database is an organized collection of data that allows efficient storage, retrieval, and management of information."
+},
+{
+    "question": "What is DBMS?",
+    "answer": "A Database Management System (DBMS) is software used to create, manage, and maintain databases."
+},
+{
+    "question": "What is SQL?",
+    "answer": "SQL stands for Structured Query Language. It is used to create, retrieve, update, and manage data in relational databases."
+},
+{
+    "question": "What is HTML?",
+    "answer": "HTML stands for HyperText Markup Language. It is the standard language used to create web pages."
+},
+{
+    "question": "What is CSS?",
+    "answer": "CSS stands for Cascading Style Sheets. It is used to style and design web pages."
+},
+{
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a programming language used to make web pages interactive."
+},
+{
+    "question": "What is Java?",
+    "answer": "Java is an object-oriented programming language used for web, desktop, and mobile application development."
+},
+{
+    "question": "What is C programming?",
+    "answer": "C is a general-purpose programming language widely used for system programming and software development."
+},
+{
+    "question": "What is C++?",
+    "answer": "C++ is an extension of C that supports object-oriented programming."
+},
+{
+    "question": "What is Git?",
+    "answer": "Git is a distributed version control system used to track changes in source code."
+},
+{
+    "question": "What is GitHub?",
+    "answer": "GitHub is a cloud-based platform for hosting Git repositories and collaborating on software projects."
+},
+{
+    "question": "What is Data Science?",
+    "answer": "Data Science is the field of extracting knowledge and insights from structured and unstructured data."
+},
+{
+    "question": "What is NumPy?",
+    "answer": "NumPy is a Python library used for numerical computing and working with arrays."
+},
+{
+    "question": "What is Pandas?",
+    "answer": "Pandas is a Python library used for data manipulation and data analysis."
+},
+{
+    "question": "What is Matplotlib?",
+    "answer": "Matplotlib is a Python library used to create graphs and data visualizations."
+},
+{
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers."
+},
+{
+    "question": "What is a Neural Network?",
+    "answer": "A neural network is a computational model inspired by the human brain and used in deep learning."
+},
+{
+    "question": "What is Supervised Learning?",
+    "answer": "Supervised learning is a machine learning technique that trains models using labeled data."
+},
+{
+    "question": "What is Unsupervised Learning?",
+    "answer": "Unsupervised learning finds patterns and relationships in unlabeled data."
+},
+{
+    "question": "What is Reinforcement Learning?",
+    "answer": "Reinforcement learning is a machine learning technique where an agent learns by receiving rewards or penalties."
+},
+{
+    "question": "What is Cloud Computing?",
+    "answer": "Cloud computing provides computing services such as storage, servers, and databases over the internet."
+},
+{
+    "question": "What is Cyber Security?",
+    "answer": "Cyber Security is the practice of protecting computer systems and networks from cyber threats."
+},
+{
+    "question": "What is an Algorithm?",
+    "answer": "An algorithm is a step-by-step procedure used to solve a problem or perform a task."
+},
+{
+    "question": "What is a Compiler?",
+    "answer": "A compiler translates source code written in a programming language into machine code."
+},
+{
+    "question": "What is an IDE?",
+    "answer": "An IDE, or Integrated Development Environment, is software used for writing, testing, and debugging code."
+},
+{
+    "question": "What is Object-Oriented Programming?",
+    "answer": "Object-Oriented Programming is a programming paradigm based on objects, classes, inheritance, encapsulation, and polymorphism."
+},
+{
+    "question": "What is a Variable?",
+    "answer": "A variable is a named memory location used to store data in a program."
+},
+{
+    "question": "What is a Function?",
+    "answer": "A function is a reusable block of code that performs a specific task."
+},
+{
+    "question": "What is a Loop?",
+    "answer": "A loop repeatedly executes a block of code until a specified condition is met."
+},
+{
+    "question": "What is an API?",
+    "answer": "An API, or Application Programming Interface, allows different software applications to communicate with each other."
+}
+]
